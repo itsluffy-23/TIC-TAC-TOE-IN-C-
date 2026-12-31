@@ -1,1 +1,1 @@
-# TIC-TAC-TOE-IN-C-
+# Its Fun and Easy to play Give it your best shot.
