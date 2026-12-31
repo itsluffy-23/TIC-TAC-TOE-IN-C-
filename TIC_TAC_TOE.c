@@ -1,6 +1,7 @@
 #include<stdio.h>
 #include<string.h>
 #include <ctype.h>
+#include<windows.h> // for Sleep(10000) 
 
 #define MAX_PLAYERS 500
 
@@ -206,6 +207,9 @@ void main() {
 	}
 
 	int w = checkWinner();
+
+	// Suspense bnao before declaring the winner
+	Sleep(10000);  // Wait approximately 10 seconds
 
 	if(w==1) {
 		p1.wins++;
